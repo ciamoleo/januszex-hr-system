@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Januszex.Library/Januszex.Library.csproj" />
+  <Project Path="Januszex.UI/Januszex.UI.csproj" />
+</Solution>
